@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuestionBank>
+  <ExportDate>2026-05-24</ExportDate>
+  <TotalQuestions>17</TotalQuestions>
+  <Subject name="DBMS">
+    <Question id="9" difficulty="EASY">
+      <Text>What does SQL stand for?</Text>
+      <OptionA>Structured Query Language</OptionA>
+      <OptionB>Simple Query Language</OptionB>
+      <OptionC>Sequential Query Logic</OptionC>
+      <OptionD>Standard Question Language</OptionD>
+      <CorrectOption>A</CorrectOption>
+    </Question>
+    <Question id="10" difficulty="EASY">
+      <Text>Which SQL command retrieves data?</Text>
+      <OptionA>INSERT</OptionA>
+      <OptionB>UPDATE</OptionB>
+      <OptionC>SELECT</OptionC>
+      <OptionD>DELETE</OptionD>
+      <CorrectOption>C</CorrectOption>
+    </Question>
+    <Question id="11" difficulty="EASY">
+      <Text>What is a PRIMARY KEY?</Text>
+      <OptionA>A key used for encryption</OptionA>
+      <OptionB>Uniquely identifies each row in a table</OptionB>
+      <OptionC>First column in any table</OptionC>
+      <OptionD>A foreign key reference</OptionD>
+      <CorrectOption>B</CorrectOption>
+    </Question>
+    <Question id="12" difficulty="MEDIUM">
+      <Text>Which JOIN returns only matching rows from both tables?</Text>
+      <OptionA>LEFT JOIN</OptionA>
+      <OptionB>RIGHT JOIN</OptionB>
+      <OptionC>FULL JOIN</OptionC>
+      <OptionD>INNER JOIN</OptionD>
+      <CorrectOption>D</CorrectOption>
+    </Question>
+    <Question id="13" difficulty="HARD">
+      <Text>What does ACID stand for in transactions?</Text>
+      <OptionA>Array, Class, Index, Data</OptionA>
+      <OptionB>Atomicity, Consistency, Isolation, Durability</OptionB>
+      <OptionC>Access, Control, Index, Database</OptionC>
+      <OptionD>Aggregate, Count, Insert, Delete</OptionD>
+      <CorrectOption>B</CorrectOption>
+    </Question>
+    <Question id="14" difficulty="MEDIUM">
+      <Text>Which clause filters groups after GROUP BY?</Text>
+      <OptionA>WHERE</OptionA>
+      <OptionB>HAVING</OptionB>
+      <OptionC>ORDER BY</OptionC>
+      <OptionD>LIMIT</OptionD>
+      <CorrectOption>B</CorrectOption>
+    </Question>
+    <Question id="15" difficulty="MEDIUM">
+      <Text>What is a FOREIGN KEY?</Text>
+      <OptionA>A key stored in another database</OptionA>
+      <OptionB>Primary key of same table</OptionB>
+      <OptionC>References primary key of another table</OptionC>
+      <OptionD>An encrypted key</OptionD>
+      <CorrectOption>C</CorrectOption>
+    </Question>
+    <Question id="16" difficulty="EASY">
+      <Text>Which SQL function counts rows?</Text>
+      <OptionA>SUM()</OptionA>
+      <OptionB>AVG()</OptionB>
+      <OptionC>COUNT()</OptionC>
+      <OptionD>MAX()</OptionD>
+      <CorrectOption>C</CorrectOption>
+    </Question>
+  </Subject>
+  <Subject name="Java">
+    <Question id="1" difficulty="MEDIUM">
+      <Text>What is polymorphism in Java?</Text>
+      <OptionA>A way to create objects</OptionA>
+      <OptionB>Ability of an object to take many forms</OptionB>
+      <OptionC>A type of loop structure</OptionC>
+      <OptionD>A database design pattern</OptionD>
+      <CorrectOption>B</CorrectOption>
+    </Question>
+    <Question id="2" difficulty="EASY">
+      <Text>Which keyword is used to inherit a class?</Text>
+      <OptionA>implements</OptionA>
+      <OptionB>extends</OptionB>
+      <OptionC>inherits</OptionC>
+      <OptionD>super</OptionD>
+      <CorrectOption>B</CorrectOption>
+    </Question>
+    <Question id="3" difficulty="EASY">
+      <Text>What does JVM stand for?</Text>
+      <OptionA>Java Virtual Memory</OptionA>
+      <OptionB>Java Variable Machine</OptionB>
+      <OptionC>Java Virtual Machine</OptionC>
+      <OptionD>Java Verified Module</OptionD>
+      <CorrectOption>C</CorrectOption>
+    </Question>
+    <Question id="4" difficulty="MEDIUM">
+      <Text>Which of these is NOT a Java primitive type?</Text>
+      <OptionA>int</OptionA>
+      <OptionB>boolean</OptionB>
+      <OptionC>String</OptionC>
+      <OptionD>char</OptionD>
+      <CorrectOption>C</CorrectOption>
+    </Question>
+    <Question id="5" difficulty="EASY">
+      <Text>What is the output of 10 % 3 in Java?</Text>
+      <OptionA>3</OptionA>
+      <OptionB>1</OptionB>
+      <OptionC>0</OptionC>
+      <OptionD>2</OptionD>
+      <CorrectOption>B</CorrectOption>
+    </Question>
+    <Question id="6" difficulty="MEDIUM">
+      <Text>Which interface does HashMap implement?</Text>
+      <OptionA>List</OptionA>
+      <OptionB>Set</OptionB>
+      <OptionC>Map</OptionC>
+      <OptionD>Collection</OptionD>
+      <CorrectOption>C</CorrectOption>
+    </Question>
+    <Question id="7" difficulty="MEDIUM">
+      <Text>What is a NullPointerException?</Text>
+      <OptionA>Using an array out of bounds</OptionA>
+      <OptionB>Dividing by zero</OptionB>
+      <OptionC>Accessing a method on null object reference</OptionC>
+      <OptionD>Running out of memory</OptionD>
+      <CorrectOption>C</CorrectOption>
+    </Question>
+    <Question id="8" difficulty="HARD">
+      <Text>Which keyword prevents method overriding?</Text>
+      <OptionA>static</OptionA>
+      <OptionB>final</OptionB>
+      <OptionC>private</OptionC>
+      <OptionD>abstract</OptionD>
+      <CorrectOption>B</CorrectOption>
+    </Question>
+    <Question id="17" difficulty="MEDIUM">
+      <Text>What is an interface in Java?</Text>
+      <OptionA>A class with no methods</OptionA>
+      <OptionB>A blueprint of a class</OptionB>
+      <OptionC>A type of variable</OptionC>
+      <OptionD>A loop structure</OptionD>
+      <CorrectOption>B</CorrectOption>
+    </Question>
+  </Subject>
+</QuestionBank>

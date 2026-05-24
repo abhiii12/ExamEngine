@@ -1,0 +1,14 @@
+# Compiled
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Credentials — NEVER commit
+src/main/resources/db.properties
+
+# OS
+.DS_Store
+Thumbs.db
